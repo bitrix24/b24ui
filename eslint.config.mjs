@@ -407,6 +407,8 @@ export default createConfigForNuxt({
   betterTailwindcssConfig(['src/theme/**/*.ts'], 'playgrounds/nuxt/app/assets/css/main.css', {
     ignore: [
       ...AIR_HOOK_CLASSES,
+      // Layout selectors declared in `src/runtime/index.css`.
+      '^b24-page-(card|columns)$',
       // Air hook classes: plain selectors in `src/runtime/air-design-tokens/**/*.css`, not utilities.
       '^--air$',
       '^--style-(filled|tinted|outline|plain|selection|default|danger|success|warning|primary|secondary|collab|ai|link)(-[a-z0-9-]+)?$',

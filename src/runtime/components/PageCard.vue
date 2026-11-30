@@ -6,8 +6,11 @@ import type { IconComponent } from '../types/icons'
 import type { AvatarProps } from './Avatar.vue'
 import type { LinkProps } from './Link.vue'
 import type { ComponentConfig } from '../types/tv'
+import { tv } from '../utils/tv'
 
 type PageCard = ComponentConfig<typeof theme, AppConfig, 'pageCard'>
+
+const defaultPageCardTheme = tv({ extend: theme })
 
 /**
  * @memo not use spotlight
@@ -79,7 +82,6 @@ import { useAppConfig } from '#imports'
 import { useComponentProps } from '../composables/useComponentProps'
 import { usePrefix } from '../composables/usePrefix'
 import { getSlotChildrenText } from '../utils'
-import { tv } from '../utils/tv'
 import B24Avatar from './Avatar.vue'
 import B24Link from './Link.vue'
 
@@ -97,8 +99,7 @@ const cardRef = ref<HTMLElement>()
 const appConfig = useAppConfig() as PageCard['AppConfig']
 const prefix = usePrefix()
 
-// eslint-disable-next-line vue/no-dupe-keys
-const b24ui = computed(() => tv({ extend: theme, ...(appConfig.b24ui?.pageCard || {}) })({
+const cardVariants = computed(() => ({
   orientation: props.orientation,
   reverse: props.reverse,
   variant: props.variant,
@@ -107,6 +108,15 @@ const b24ui = computed(() => tv({ extend: theme, ...(appConfig.b24ui?.pageCard |
   highlight: props.highlight,
   highlightColor: props.highlightColor
 }))
+
+// eslint-disable-next-line vue/no-dupe-keys
+const b24ui = computed(() => tv({ extend: theme, ...(appConfig.b24ui?.pageCard || {}) })(cardVariants.value))
+
+const hasCustomRoot = computed(() => {
+  if (props.class || props.b24ui?.root) return true
+
+  return !!appConfig.b24ui?.pageCard && b24ui.value.root() !== defaultPageCardTheme(cardVariants.value).root()
+})
 
 const ariaLabel = computed(() => {
   const slotText = slots.title && getSlotChildrenText(slots.title())
@@ -120,6 +130,7 @@ const ariaLabel = computed(() => {
     :as="props.as"
     :data-orientation="props.orientation"
     data-slot="root"
+    :data-b24-page-card-custom-root="hasCustomRoot || (!props.to && $attrs.style) ? '' : undefined"
     :class="b24ui.root({ class: [props.b24ui?.root, props.class] })"
     v-bind="!props.to ? $attrs : {}"
     @click="props.onClick"

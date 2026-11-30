@@ -7,7 +7,7 @@ exports[`PageCardGroup > renders with b24ui correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -22,7 +22,7 @@ exports[`PageCardGroup > renders with b24ui correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -41,7 +41,7 @@ exports[`PageCardGroup > renders with b24ui correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -68,7 +68,7 @@ exports[`PageCardGroup > renders with badge slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" checked="" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) ring-2 ring-(--ui-color-design-filled-success-stroke) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) ring-2 ring-(--ui-color-design-filled-success-stroke) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -83,7 +83,7 @@ exports[`PageCardGroup > renders with badge slot correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -102,7 +102,7 @@ exports[`PageCardGroup > renders with badge slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -129,7 +129,7 @@ exports[`PageCardGroup > renders with categoryLabel slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Category slot</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -144,7 +144,7 @@ exports[`PageCardGroup > renders with categoryLabel slot correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -163,7 +163,7 @@ exports[`PageCardGroup > renders with categoryLabel slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Category slot</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -190,7 +190,7 @@ exports[`PageCardGroup > renders with class correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -205,7 +205,7 @@ exports[`PageCardGroup > renders with class correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -224,7 +224,7 @@ exports[`PageCardGroup > renders with class correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -251,7 +251,7 @@ exports[`PageCardGroup > renders with columns 1 correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -266,7 +266,7 @@ exports[`PageCardGroup > renders with columns 1 correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -285,7 +285,7 @@ exports[`PageCardGroup > renders with columns 1 correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -312,7 +312,7 @@ exports[`PageCardGroup > renders with columns 2 correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -327,7 +327,7 @@ exports[`PageCardGroup > renders with columns 2 correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -346,7 +346,7 @@ exports[`PageCardGroup > renders with columns 2 correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -373,7 +373,7 @@ exports[`PageCardGroup > renders with columns 4 correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -388,7 +388,7 @@ exports[`PageCardGroup > renders with columns 4 correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -407,7 +407,7 @@ exports[`PageCardGroup > renders with columns 4 correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -434,7 +434,7 @@ exports[`PageCardGroup > renders with disabled correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" data-disabled="true" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" disabled="" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -449,7 +449,7 @@ exports[`PageCardGroup > renders with disabled correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" data-disabled="true" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" disabled="" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -468,7 +468,7 @@ exports[`PageCardGroup > renders with disabled correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" data-disabled="true" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" disabled="" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -495,7 +495,7 @@ exports[`PageCardGroup > renders with items correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -510,7 +510,7 @@ exports[`PageCardGroup > renders with items correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -529,7 +529,7 @@ exports[`PageCardGroup > renders with items correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -556,7 +556,7 @@ exports[`PageCardGroup > renders with leading slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -571,7 +571,7 @@ exports[`PageCardGroup > renders with leading slot correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -590,7 +590,7 @@ exports[`PageCardGroup > renders with leading slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -617,7 +617,7 @@ exports[`PageCardGroup > renders with legend correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -632,7 +632,7 @@ exports[`PageCardGroup > renders with legend correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -651,7 +651,7 @@ exports[`PageCardGroup > renders with legend correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -678,7 +678,7 @@ exports[`PageCardGroup > renders with legend slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -693,7 +693,7 @@ exports[`PageCardGroup > renders with legend slot correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -712,7 +712,7 @@ exports[`PageCardGroup > renders with legend slot correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -739,7 +739,7 @@ exports[`PageCardGroup > renders with modelValue correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -754,7 +754,7 @@ exports[`PageCardGroup > renders with modelValue correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" checked="" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) ring-2 ring-(--ui-color-design-filled-success-stroke) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) ring-2 ring-(--ui-color-design-filled-success-stroke) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -774,7 +774,7 @@ exports[`PageCardGroup > renders with modelValue correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -801,7 +801,7 @@ exports[`PageCardGroup > renders with multiple correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="checkbox" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -816,7 +816,7 @@ exports[`PageCardGroup > renders with multiple correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="checkbox" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -835,7 +835,7 @@ exports[`PageCardGroup > renders with multiple correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="checkbox" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -862,7 +862,7 @@ exports[`PageCardGroup > renders with required correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" required="" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -877,7 +877,7 @@ exports[`PageCardGroup > renders with required correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" required="" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -896,7 +896,7 @@ exports[`PageCardGroup > renders with required correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" required="" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -923,7 +923,7 @@ exports[`PageCardGroup > renders with size lg correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-4">
                 <!--v-if-->
@@ -938,7 +938,7 @@ exports[`PageCardGroup > renders with size lg correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-4">
                 <!--v-if-->
@@ -957,7 +957,7 @@ exports[`PageCardGroup > renders with size lg correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-4">
                 <!--v-if-->
@@ -984,7 +984,7 @@ exports[`PageCardGroup > renders with size sm correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group A</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-2.5">
                 <!--v-if-->
@@ -999,7 +999,7 @@ exports[`PageCardGroup > renders with size sm correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-2.5">
                 <!--v-if-->
@@ -1018,7 +1018,7 @@ exports[`PageCardGroup > renders with size sm correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <div data-slot="categoryLabel" class="text-(length:--ui-font-size-base)/[normal] font-(--ui-font-weight-medium) text-(--ui-color-design-outline-content-secondary)">Group B</div>
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-2.5">
                 <!--v-if-->
@@ -1045,7 +1045,7 @@ exports[`PageCardGroup > renders without categories correctly 1`] = `
     <div data-slot="group" class="flex flex-col gap-4">
       <!--v-if-->
       <div data-slot="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="a">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -1060,7 +1060,7 @@ exports[`PageCardGroup > renders without categories correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="b">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->
@@ -1075,7 +1075,7 @@ exports[`PageCardGroup > renders without categories correctly 1`] = `
             <!--v-if-->
           </div>
         </label><label data-slot="item" class="relative flex cursor-pointer transition-shadow duration-200 rounded-lg [&amp;:not([data-disabled])]:hover:shadow-(--ui-shadow-bottom-l) data-[disabled]:cursor-not-allowed"><input type="radio" name="v-0" class="sr-only" value="c">
-          <div data-orientation="vertical" data-slot="root" class="relative flex rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
+          <div data-orientation="vertical" data-slot="root" data-b24-page-card-custom-root="" class="b24-page-card relative rounded-lg bg-(--ui-color-design-outline-bg) border-(--ui-color-design-outline-stroke) border-(length:--ui-design-outline-stroke-weight) text-(--ui-color-design-outline-content) flex-1">
             <div data-slot="container" class="relative flex flex-col flex-1 lg:grid lg:grid-cols-1 gap-x-8 gap-y-4 p-4 sm:p-6">
               <div data-slot="wrapper" class="flex-1 flex flex-row items-center gap-3">
                 <!--v-if-->

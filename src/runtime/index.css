@@ -36,6 +36,23 @@
   }
 }
 
+@layer components {
+  .b24-page-card {
+    display: flex;
+  }
+
+  /* Safari can carry a block card's margin into the next CSS column (b24ui#803).
+     Inline flex keeps the card's inner layout and avoids the misplaced margin.
+     Keep an explicitly customized root in block flow so its auto margins work. */
+  @supports (font: -apple-system-body) {
+    .b24-page-columns > .b24-page-card:not([data-b24-page-card-custom-root]) {
+      display: inline-flex;
+      width: -webkit-fill-available;
+      vertical-align: top;
+    }
+  }
+}
+
 @layer theme {
   :root, :host {
     --b24ui-header-height: 3.625rem;
