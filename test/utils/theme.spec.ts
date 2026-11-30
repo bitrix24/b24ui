@@ -1,6 +1,20 @@
 import { describe, it, expect } from 'vitest'
-import { applyDefaultVariants, applyUnstyled } from '../../src/utils/theme'
+import { applyDefaultVariants, applyPrefixToObject, applyUnstyled } from '../../src/utils/theme'
 import fieldGroup from '../../src/theme/field-group'
+import pageCard from '../../src/theme/page-card'
+import pageColumns from '../../src/theme/page-columns'
+
+describe('PageColumns layout selectors', () => {
+  it('keeps runtime selectors with prefixed utilities', () => {
+    expect(applyPrefixToObject(pageCard, 'tw').slots.root).toBe('b24-page-card tw:relative tw:rounded-lg')
+    expect(applyPrefixToObject(pageColumns, 'tw').base.split(' ').slice(0, 3)).toEqual(['b24-page-columns', 'tw:relative', 'tw:columns-1'])
+  })
+
+  it('removes the layout selectors from unstyled themes', () => {
+    expect(applyUnstyled(pageCard, true).slots.root).toBe('')
+    expect(applyUnstyled(pageColumns, true).base).toBe('')
+  })
+})
 
 describe('applyUnstyled', () => {
   const theme = () => ({

@@ -1,3 +1,6 @@
+// These selectors belong to the runtime stylesheet, not to Tailwind utilities.
+const runtimeLayoutClasses = new Set(['b24-page-card', 'b24-page-columns'])
+
 /**
  * Prefix Tailwind CSS utility classes with the specified prefix
  * @param classString - The class string to prefix
@@ -14,7 +17,7 @@ function prefixClasses(classString: string, prefix: string): string {
   return classString
     .split(' ')
     .filter(Boolean)
-    .map(cls => `${prefix}:${cls}`)
+    .map(cls => runtimeLayoutClasses.has(cls) ? cls : `${prefix}:${cls}`)
     .join(' ')
 }
 

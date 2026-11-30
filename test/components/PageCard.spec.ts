@@ -66,6 +66,16 @@ describe('PageCard', () => {
     expect(wrapper.attributes('data-testid')).toBe('test-id')
   })
 
+  it.each([
+    { props: { class: 'w-24 mx-auto' } },
+    { props: { b24ui: { root: 'w-24 mx-auto' } } },
+    { attrs: { style: 'width: 96px; margin-inline: auto' } }
+  ])('keeps a customized root out of the Safari column workaround', async (options) => {
+    const wrapper = await mountSuspended(PageCard, options)
+
+    expect(wrapper.attributes('data-b24-page-card-custom-root')).toBe('')
+  })
+
   it('forwards attrs to link when `to` prop is set', async () => {
     const wrapper = await mountSuspended(PageCard, {
       props: { title: 'Title', to: 'https://github.com/benjamincanac' },

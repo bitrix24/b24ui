@@ -96,6 +96,7 @@ const cardRef = ref<HTMLElement>()
 
 const appConfig = useAppConfig() as PageCard['AppConfig']
 const prefix = usePrefix()
+const hasCustomRoot = computed(() => !!(props.class || props.b24ui?.root || appConfig.b24ui?.pageCard))
 
 // eslint-disable-next-line vue/no-dupe-keys
 const b24ui = computed(() => tv({ extend: theme, ...(appConfig.b24ui?.pageCard || {}) })({
@@ -120,6 +121,7 @@ const ariaLabel = computed(() => {
     :as="props.as"
     :data-orientation="props.orientation"
     data-slot="root"
+    :data-b24-page-card-custom-root="hasCustomRoot || (!props.to && $attrs.style) ? '' : undefined"
     :class="b24ui.root({ class: [props.b24ui?.root, props.class] })"
     v-bind="!props.to ? $attrs : {}"
     @click="props.onClick"
