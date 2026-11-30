@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.15.1](https://github.com/bitrix24/b24ui/compare/v2.15.0...v2.15.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **page-columns:** align card columns in Safari ([#804](https://github.com/bitrix24/b24ui/issues/804)) ([c8c99fd](https://github.com/bitrix24/b24ui/commit/c8c99fd9b6de83374305740005f9aef37ebc9200))
+
 ## [2.15.0](https://github.com/bitrix24/b24ui/compare/v2.14.0...v2.15.0) (2026-10-16)
 
 
