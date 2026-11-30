@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { axe } from 'vitest-axe'
 import { mountSuspended } from '@nuxt/test-utils/runtime'
+import { useAppConfig } from '#imports'
 import { renderEach } from '../component-render'
 import PageCard from '../../src/runtime/components/PageCard.vue'
 import theme from '#build/b24ui/page-card'
@@ -74,6 +75,25 @@ describe('PageCard', () => {
     const wrapper = await mountSuspended(PageCard, options)
 
     expect(wrapper.attributes('data-b24-page-card-custom-root')).toBe('')
+  })
+
+  it.each([
+    { slot: 'title', classes: 'italic', customRoot: undefined },
+    { slot: 'root', classes: 'w-24 mx-auto', customRoot: '' }
+  ] as const)('checks the root when the app config customizes $slot', async ({ slot, classes, customRoot }) => {
+    const appConfig = useAppConfig() as { b24ui?: { pageCard?: { slots: Partial<Record<'root' | 'title', string>> } } }
+    const previousUI = appConfig.b24ui
+    appConfig.b24ui = { ...previousUI, pageCard: { slots: { [slot]: classes } } }
+
+    try {
+      const wrapper = await mountSuspended(PageCard, { props: { title: 'Title' } })
+      const styledSlot = slot === 'root' ? wrapper : wrapper.get('[data-slot="title"]')
+
+      expect(styledSlot.classes()).toEqual(expect.arrayContaining(classes.split(' ')))
+      expect(wrapper.attributes('data-b24-page-card-custom-root')).toBe(customRoot)
+    } finally {
+      appConfig.b24ui = previousUI
+    }
   })
 
   it('forwards attrs to link when `to` prop is set', async () => {
