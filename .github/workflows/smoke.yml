@@ -34,7 +34,9 @@ concurrency:
 
 jobs:
   smoke:
-    runs-on: ubuntu-latest
+    # The locked Playwright cannot install Chromium on Ubuntu 26.04.
+    # Revisit when updating playwright-core.
+    runs-on: ubuntu-24.04
     # Nobody is watching a nightly run. Two application builds and two page
     # loads take about five minutes; anything past twenty is hung, and the
     # GitHub default would let it sit for six hours before saying so.
